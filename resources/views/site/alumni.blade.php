@@ -6,7 +6,7 @@
                 <li aria-current="page">Bivši učenici</li>
             </ol>
             <h1>Bivši učenici</h1>
-            <p class="lead">Šta im je naša gimnazija značila i gdje su danas – poruke učenika koji su klupe ove škole zamijenili fakultetima, poslom i životom širom svijeta.</p>
+            <p class="lead">Šta im je naša gimnazija značila i gdje su danas?</p>
         </div>
     </header>
 

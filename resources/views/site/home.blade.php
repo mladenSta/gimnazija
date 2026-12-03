@@ -278,7 +278,7 @@
                     <div class="section-head reveal" style="margin-bottom:30px">
                         <div>
                             <span class="eyebrow">Poruke bivših učenika</span>
-                            <h2>Šta kažu naši <em>bivši učenici</em></h2>
+                            <h2>Šta kažu naši <em>bivši učenici</em>?</h2>
                         </div>
                         @if ($testiPages->count() > 1)
                             <div class="carousel-dots" aria-label="Poruke bivših učenika">
