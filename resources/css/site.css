@@ -2116,6 +2116,16 @@ header.site {
     place-items: center;
     background: var(--teal-100);
     font-size: 1.4rem;
+    color: var(--teal-600);
+    transition: 0.25s;
+}
+.club .dot svg {
+    width: 22px;
+    height: 22px;
+}
+.club:hover .dot {
+    background: rgba(255, 255, 255, 0.2);
+    color: #fff;
 }
 .ribbon-track img {
     background: var(--teal-100);

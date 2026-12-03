@@ -86,7 +86,7 @@
             </div>
             <div class="tracks">
                 <a href="/upis-2020/" class="track"><span class="num">01</span><div><strong>Opšti smjer</strong><span>Široko obrazovanje za sve fakultete</span></div></a>
-                <a href="/upis-2020/" class="track"><span class="num">02</span><div><strong>Društveno-jezički smjer</strong><span>Jezici, istorija, komunikacija</span></div></a>
+                <a href="/category/drustveno-jezicki-smjer/" class="track"><span class="num">02</span><div><strong>Društveno-jezički smjer</strong><span>Jezici, istorija, komunikacija</span></div></a>
                 <a href="/category/racunarski-smjer/" class="track"><span class="num">03</span><div><strong>Računarsko-informatički smjer</strong><span>Programiranje i digitalne vještine</span></div></a>
             </div>
         </div>
@@ -187,6 +187,10 @@
         ['href' => '/psiholoska-sekcija/', 'image' => 'wp-content/uploads/2023/12/411198807_853581403229513_4547516130048883423_n-150x150.jpg', 'name' => 'Psihološka sekcija'],
         ['href' => '/muzicka-kultura/', 'image' => 'wp-content/uploads/2026/04/678580617_122181572036770111_1286488492449824675_n-150x150.jpg', 'name' => 'Muzička kultura'],
         ['href' => '/engleski-jezik/', 'image' => 'wp-content/uploads/2026/02/640998800_122174747966770111_5923621085678546391_n-150x150.jpg', 'name' => 'Engleski jezik'],
+        // Category sections: photo = featured image of the newest post in the category.
+        ['href' => '/category/likovna-sekcija/', 'category' => 'likovna-sekcija', 'icon' => 'heart', 'name' => 'Likovna sekcija'],
+        ['href' => '/category/novinarska-sekcija/', 'category' => 'novinarska-sekcija', 'icon' => 'book', 'name' => 'Novinarska sekcija'],
+        ['href' => '/category/recitatorsko-literarna-sekcija/', 'category' => 'recitatorsko-literarna-sekcija', 'icon' => 'feather', 'name' => 'Recitatorsko-literarna sekcija'],
     ];
 @endphp
 <section class="section featured" id="sekcije">
@@ -214,7 +218,8 @@
 
         <div class="clubs reveal">
             @foreach ($clubs as $c)
-                <a href="{{ $c['href'] }}" class="club">@if (file_exists(public_path($c['image'])))<img src="/{{ $c['image'] }}" alt="" loading="lazy" width="48" height="48">@endif{{ $c['name'] }}</a>
+                @php($photo = isset($c['image']) && file_exists(public_path($c['image'])) ? '/'.$c['image'] : ($clubPhotos[$c['category'] ?? ''] ?? null))
+                <a href="{{ $c['href'] }}" class="club">@if ($photo)<img src="{{ $photo }}" alt="" loading="lazy" width="48" height="48">@else<span class="dot" aria-hidden="true"><svg><use href="#i-{{ $c['icon'] ?? 'star' }}"/></svg></span>@endif{{ $c['name'] }}</a>
             @endforeach
         </div>
     </div>

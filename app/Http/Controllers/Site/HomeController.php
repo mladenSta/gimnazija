@@ -4,6 +4,7 @@ namespace App\Http\Controllers\Site;
 
 use App\Http\Controllers\Controller;
 use App\Models\AlumniTestimonial;
+use App\Models\Category;
 use App\Models\Event;
 use App\Models\Gallery;
 use App\Models\GalleryItem;
@@ -43,6 +44,7 @@ class HomeController extends Controller
             'events' => Event::query()->upcoming()->limit(6)->get(),
             'testimonials' => AlumniTestimonial::query()->published()->with('photo')->limit(30)->get(),
             'gallery' => $bottom,
+            'clubPhotos' => $this->clubPhotos(['likovna-sekcija', 'novinarska-sekcija', 'recitatorsko-literarna-sekcija']),
             'filterTags' => $filterTags,
             'seo' => Seo::make(
                 image: $slides->first()?->media->url('large'),
@@ -78,5 +80,32 @@ class HomeController extends Controller
         }
 
         return $gallery->items()->with($withTags ? ['media', 'tags'] : ['media'])->get();
+    }
+
+    /**
+     * Small photo for the section chips that are categories: the featured
+     * image of the newest published post in that category.
+     *
+     * @param  list<string>  $slugs
+     * @return array<string, string> category slug => thumbnail URL
+     */
+    private function clubPhotos(array $slugs): array
+    {
+        $photos = [];
+
+        foreach (Category::query()->whereIn('slug', $slugs)->get() as $category) {
+            $post = $category->posts()
+                ->published()
+                ->whereNotNull('featured_media_id')
+                ->with('featuredImage')
+                ->latest('published_at')
+                ->first();
+
+            if ($post?->featuredImage !== null) {
+                $photos[$category->slug] = $post->featuredImage->url('thumb');
+            }
+        }
+
+        return $photos;
     }
 }

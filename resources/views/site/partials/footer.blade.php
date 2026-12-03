@@ -30,6 +30,9 @@
                     <li><a href="/muzicka-kultura/">Muzička kultura</a></li>
                     <li><a href="/engleski-jezik/">Engleski jezik</a></li>
                     <li><a href="/category/istorijska-sekcija/">Istorijska sekcija</a></li>
+                    <li><a href="/category/likovna-sekcija/">Likovna sekcija</a></li>
+                    <li><a href="/category/novinarska-sekcija/">Novinarska sekcija</a></li>
+                    <li><a href="/category/recitatorsko-literarna-sekcija/">Recitatorsko-literarna sekcija</a></li>
                 </ul>
             </div>
             <div>
