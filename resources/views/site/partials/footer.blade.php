@@ -17,6 +17,8 @@
                 <ul>
                     <li><a href="/istorijat-skole/">Istorijat škole</a></li>
                     <li><a href="/upis-2020/">Upis 2026.</a></li>
+                    <li><a href="/category/drustveno-jezicki-smjer/">Društveno-jezički smjer</a></li>
+                    <li><a href="/category/racunarski-smjer/">Računarski smjer</a></li>
                     <li><a href="/koraci2/">Koraci</a></li>
                     <li><a href="/biblioteka/">Biblioteka</a></li>
                     <li><a href="/misija-i-vizija/">Misija i vizija</a></li>
