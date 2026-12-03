@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\Site\AlumniController;
 use App\Http\Controllers\Site\ArchiveController;
 use App\Http\Controllers\Site\ContentController;
 use App\Http\Controllers\Site\FeedController;
@@ -33,6 +34,8 @@ Route::middleware([EnsureTrailingSlash::class, CountVisit::class])->group(functi
 
     Route::get('category/{slug}/', [ArchiveController::class, 'category'])->where('slug', '[a-z0-9%\-]+')->name('category');
     Route::get('category/{slug}/page/{page}/', [ArchiveController::class, 'category'])->where('slug', '[a-z0-9%\-]+')->whereNumber('page')->name('category.page');
+
+    Route::get('bivsi-ucenici/', AlumniController::class)->name('alumni');
 
     Route::get('feed/', [FeedController::class, 'rss'])->name('feed');
     Route::get('sitemap.xml', [FeedController::class, 'sitemap'])->name('sitemap');

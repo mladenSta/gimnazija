@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url><loc>{{ $base }}/</loc><changefreq>daily</changefreq><priority>1.0</priority></url>
     <url><loc>{{ $base }}/vijesti/</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+    <url><loc>{{ $base }}/bivsi-ucenici/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
     @foreach ($pages as $page)
         <url><loc>{{ $base }}{{ $page->path() }}</loc><lastmod>{{ $page->updated_at?->toAtomString() }}</lastmod><priority>0.7</priority></url>
     @endforeach

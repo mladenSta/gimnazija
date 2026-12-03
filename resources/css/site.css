@@ -2333,3 +2333,37 @@ header.site::before {
 .testi-more:hover {
     text-decoration: underline;
 }
+
+/* =========================================================
+   BIVŠI UČENICI page (/bivsi-ucenici/): all alumni messages
+   ========================================================= */
+.alumni-list {
+    columns: 3 320px;
+    column-gap: 24px;
+}
+.alumni-list .testi {
+    break-inside: avoid;
+    margin: 0 0 24px;
+}
+.alumni-list .testi:nth-child(2) {
+    margin-left: 0;
+    background: #fff;
+    border-color: var(--line);
+}
+.alumni-list .testi:nth-child(2) .q {
+    color: var(--teal-100);
+}
+.alumni-list .testi:nth-child(3n + 2) {
+    background: var(--plum-soft);
+    border-color: transparent;
+}
+.alumni-list .testi:nth-child(3n + 2) .q {
+    color: #e2d2ee;
+}
+.alumni-list .testi blockquote {
+    white-space: pre-line;
+}
+.alumni-more {
+    margin-top: 16px;
+    text-align: center;
+}

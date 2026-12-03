@@ -22,6 +22,7 @@
                     <li><a href="/koraci2/">Koraci</a></li>
                     <li><a href="/biblioteka/">Biblioteka</a></li>
                     <li><a href="/misija-i-vizija/">Misija i vizija</a></li>
+                    <li><a href="/bivsi-ucenici/">Bivši učenici</a></li>
                 </ul>
             </div>
             <div>

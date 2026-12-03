@@ -8,7 +8,7 @@ namespace App\Support;
 class ReservedSlugs
 {
     public const LIST = [
-        'admin', 'api', 'category', 'confirm-password', 'dashboard', 'email', 'feed', 'forgot-password',
+        'admin', 'api', 'bivsi-ucenici', 'category', 'confirm-password', 'dashboard', 'email', 'feed', 'forgot-password',
         'login', 'logout', 'page', 'passkeys', 'register', 'reset-password', 'search', 'settings',
         'sitemap', 'sitemap-xml', 'storage', 'tag', 'two-factor', 'two-factor-challenge', 'up',
         'user', 'vijesti', 'wp-admin', 'wp-content', 'wp-includes', 'wp-json', 'wp-login',

@@ -48,7 +48,7 @@
         <div class="hero-cards">
             <a href="/upis-2020/" class="hero-card"><div class="ico"><svg><use href="#i-cap"/></svg></div><div><strong>Upis 2026.</strong><span>4 odjeljenja, 3 smjera</span></div></a>
             <a href="/o-jovanu-ducicu/" class="hero-card"><div class="ico"><svg><use href="#i-feather"/></svg></div><div><strong>O Jovanu Dučiću</strong><span>Pjesnik čije ime nosimo</span></div></a>
-            <a href="/biblioteka/" class="hero-card"><div class="ico"><svg><use href="#i-book"/></svg></div><div><strong>Biblioteka</strong><span>Hiljade naslova za vas</span></div></a>
+            <a href="/bivsi-ucenici/" class="hero-card"><div class="ico"><svg><use href="#i-heart"/></svg></div><div><strong>Bivši učenici</strong><span>Poruke i sjećanja</span></div></a>
             <a href="#najave" class="hero-card"><div class="ico"><svg><use href="#i-cal"/></svg></div><div><strong>Najave</strong><span>Šta nas čeka uskoro</span></div></a>
         </div>
     </div>
