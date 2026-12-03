@@ -5,6 +5,7 @@ namespace Tests\Feature\Site;
 use App\Models\Category;
 use App\Models\Media;
 use App\Models\MenuItem;
+use App\Models\Page;
 use App\Models\Post;
 use Illuminate\Database\Migrations\Migration;
 use Illuminate\Foundation\Testing\RefreshDatabase;
@@ -67,5 +68,29 @@ class SectionsTest extends TestCase
             [null, $likovna->id, $novinarska->id, $recitatorska->id],
             $children($sekcije)->pluck('category_id')->all(),
         );
+    }
+
+    public function test_music_and_english_menu_items_open_their_categories_and_the_pages_stay(): void
+    {
+        $music = Page::factory()->create(['slug' => 'muzicka-kultura', 'title' => 'Muzička kultura']);
+        $english = Page::factory()->create(['slug' => 'engleski-jezik', 'title' => 'Engleski jezik']);
+        $musicCategory = Category::factory()->create(['slug' => 'muzicka-kultura', 'name' => 'Muzička kultura']);
+
+        $sekcije = MenuItem::query()->create(['sort_order' => 0, 'type' => 'custom', 'label' => 'Sekcije']);
+        $musicItem = MenuItem::query()->create(['parent_id' => $sekcije->id, 'sort_order' => 3, 'type' => 'page', 'page_id' => $music->id]);
+        $englishItem = MenuItem::query()->create(['parent_id' => $sekcije->id, 'sort_order' => 4, 'type' => 'page', 'page_id' => $english->id]);
+
+        $migration = require database_path('migrations/2026_12_04_100000_point_music_and_english_menu_items_to_categories.php');
+        $migration->up();
+
+        $musicItem->refresh();
+        $this->assertSame('category', $musicItem->type->value);
+        $this->assertSame($musicCategory->id, $musicItem->category_id);
+        $this->assertSame(3, $musicItem->sort_order);
+        // No "Engleski jezik" category in this database: that item is left alone.
+        $this->assertSame('page', $englishItem->fresh()?->type->value);
+
+        $this->get('/')->assertSee('href="/category/muzicka-kultura/"', false)->assertSee('href="/category/engleski-jezik/"', false);
+        $this->get('/muzicka-kultura/')->assertOk();
     }
 }

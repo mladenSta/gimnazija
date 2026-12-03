@@ -185,8 +185,8 @@
         ['href' => '/dramska-sekcija/', 'image' => 'wp-content/uploads/2026/04/667684622_122179618670770111_7068596852317087493_n-150x150.jpg', 'name' => 'Dramska sekcija'],
         ['href' => '/category/istorijska-sekcija/', 'image' => 'wp-content/uploads/2025/02/480527504_122100981884770111_1510790567258759360_n-150x150.jpg', 'name' => 'Istorijska sekcija'],
         ['href' => '/psiholoska-sekcija/', 'image' => 'wp-content/uploads/2023/12/411198807_853581403229513_4547516130048883423_n-150x150.jpg', 'name' => 'Psihološka sekcija'],
-        ['href' => '/muzicka-kultura/', 'image' => 'wp-content/uploads/2026/04/678580617_122181572036770111_1286488492449824675_n-150x150.jpg', 'name' => 'Muzička kultura'],
-        ['href' => '/engleski-jezik/', 'image' => 'wp-content/uploads/2026/02/640998800_122174747966770111_5923621085678546391_n-150x150.jpg', 'name' => 'Engleski jezik'],
+        ['href' => '/category/muzicka-kultura/', 'image' => 'wp-content/uploads/2026/04/678580617_122181572036770111_1286488492449824675_n-150x150.jpg', 'name' => 'Muzička kultura'],
+        ['href' => '/category/engleski-jezik/', 'image' => 'wp-content/uploads/2026/02/640998800_122174747966770111_5923621085678546391_n-150x150.jpg', 'name' => 'Engleski jezik'],
         // Category sections: photo = featured image of the newest post in the category.
         ['href' => '/category/likovna-sekcija/', 'category' => 'likovna-sekcija', 'icon' => 'heart', 'name' => 'Likovna sekcija'],
         ['href' => '/category/novinarska-sekcija/', 'category' => 'novinarska-sekcija', 'icon' => 'book', 'name' => 'Novinarska sekcija'],

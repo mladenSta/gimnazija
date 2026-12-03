@@ -29,8 +29,8 @@
                 <ul>
                     <li><a href="/dramska-sekcija/">Dramska sekcija</a></li>
                     <li><a href="/psiholoska-sekcija/">Psihološka sekcija</a></li>
-                    <li><a href="/muzicka-kultura/">Muzička kultura</a></li>
-                    <li><a href="/engleski-jezik/">Engleski jezik</a></li>
+                    <li><a href="/category/muzicka-kultura/">Muzička kultura</a></li>
+                    <li><a href="/category/engleski-jezik/">Engleski jezik</a></li>
                     <li><a href="/category/istorijska-sekcija/">Istorijska sekcija</a></li>
                     <li><a href="/category/likovna-sekcija/">Likovna sekcija</a></li>
                     <li><a href="/category/novinarska-sekcija/">Novinarska sekcija</a></li>
